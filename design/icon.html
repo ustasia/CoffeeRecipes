@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8">
+<!-- App icon source. Render square at 512 / 192 / 180. Content stays inside the maskable safe zone (center 80%). -->
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&display=block" rel="stylesheet">
+<style>
+html,body{margin:0;background:#141414;overflow:hidden}
+svg{display:block;width:100vw;height:100vh}
+</style></head>
+<body>
+<svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" fill="#141414"/>
+  <text x="256" y="252" text-anchor="middle" font-family="JetBrains Mono" font-weight="500" font-size="128" letter-spacing="-7" fill="#F2F1EC">0:45</text>
+  <!-- timeline track: done / now / next -->
+  <rect x="106" y="282" width="73" height="40" rx="5" fill="#F2F1EC"/>
+  <rect x="183" y="282" width="98" height="40" rx="5" fill="#2E3866"/>
+  <rect x="183" y="282" width="62" height="40" rx="5" fill="#5B7BFF"/>
+  <rect x="285" y="282" width="121" height="40" rx="5" fill="#2A2A2D"/>
+  <!-- ticks every 5s over 60s, major every 15s -->
+  <g stroke="#6E6D68" stroke-width="3">
+    <path d="M131 336v8M156 336v8M206 336v8M231 336v8M281 336v8M306 336v8M356 336v8M381 336v8"/>
+  </g>
+  <g stroke="#F2F1EC" stroke-width="3.5">
+    <path d="M107.5 330v14M181 330v14M256 330v14M331 330v14M404.5 330v14"/>
+  </g>
+</svg>
+</body></html>
