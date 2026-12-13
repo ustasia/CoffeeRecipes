@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="UTF-8">
+<!-- Link preview source. Render at 1200x630 → og.png -->
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=JetBrains+Mono:wght@400;500;700&display=block" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1200px;height:630px;overflow:hidden;background:#F2F1EC;color:#141414;font-family:Pretendard,sans-serif}
+.pg{position:absolute;inset:0;padding:64px 72px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.wm{font-family:Archivo;font-stretch:125%;font-weight:900;font-size:24px;letter-spacing:.04em}
+.wm em{font-style:normal;color:#2F54EB;margin:0 2px}
+.url{font-family:"JetBrains Mono";font-size:18px;color:#5A5954}
+h1{font-family:Archivo;font-stretch:118%;font-weight:800;font-size:104px;line-height:.95;letter-spacing:-.035em;margin-top:52px}
+.sub{font-size:27px;color:#5A5954;margin-top:22px;letter-spacing:-.01em}
+.ruler{position:absolute;left:72px;right:72px;bottom:64px}
+.rh{display:flex;justify-content:space-between;font-family:"JetBrains Mono";font-size:16px;letter-spacing:.08em;color:#5A5954;margin-bottom:12px}
+.track{display:flex;gap:4px;height:64px}
+.seg{border-radius:6px;background:#E3E2DC;font-family:"JetBrains Mono";font-size:18px;color:#5A5954;display:flex;align-items:center;gap:10px;padding:0 16px;position:relative;overflow:hidden}
+.seg b{font-weight:700}
+.seg.done{background:#141414;color:#F2F1EC}
+.seg.now{background:#2F54EB;color:#fff}
+.seg.now::after{content:"";position:absolute;inset:0;width:45%;background:rgba(255,255,255,.22)}
+.seg *{position:relative;z-index:1}
+svg{display:block;width:100%;height:18px;margin-top:8px}
+.tl{position:relative;height:22px;font-family:"JetBrains Mono";font-size:16px;color:#8C8A83;margin-top:4px}
+.tl span{position:absolute;transform:translateX(-50%)}
+.tl span:first-child{transform:none}.tl span:last-child{transform:translateX(-100%)}
+</style></head>
+<body><div class="pg">
+  <div class="top"><div class="wm">BREW<em>/</em>SPEC</div><div class="url">ustasia.github.io/CoffeeRecipes</div></div>
+  <h1>Coffee<br>Recipes</h1>
+  <p class="sub">에어로프레스·핸드드립 챔피언 레시피 — 분량 조절과 단계별 타이머</p>
+  <div class="ruler">
+    <div class="rh"><span>BREW TIMELINE</span><span>1:00</span></div>
+    <div class="track">
+      <div class="seg done" style="flex:15"><b>02</b><span>물 붓기</span></div>
+      <div class="seg now" style="flex:20"><b>03</b><span>휘젓기</span></div>
+      <div class="seg" style="flex:25"><b>04</b><span>침출</span></div>
+    </div>
+    <svg viewBox="0 0 60 10" preserveAspectRatio="none" id="t"></svg>
+    <div class="tl"><span style="left:0">0:00</span><span style="left:25%">0:15</span><span style="left:50%">0:30</span><span style="left:75%">0:45</span><span style="left:100%">1:00</span></div>
+  </div>
+</div>
+<script>
+let s="";for(let x=0;x<=60;x+=5){const m=x%15===0;s+=`<line x1="${x}" x2="${x}" y1="${m?0:5}" y2="10" stroke="${m?"#141414":"#8C8A83"}" stroke-width="${m?2:1.5}" vector-effect="non-scaling-stroke"/>`;}
+document.getElementById("t").innerHTML=s;
+</script>
+</body></html>
